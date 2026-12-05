@@ -1,18 +1,34 @@
 import streamlit as st
 
 st.title("Adil Fashion & Beauty Hub 👗")
-st.write("New Suits & Beauty Products - Cash on Delivery All Pakistan")
+st.write("Gents, Ladies & Kids - Sab Kuch - Cash on Delivery All Pakistan")
 
 st.image("https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=600", caption="New Collection")
 
-cheez = st.selectbox("Apko kya chahiye?", ["suit", "beauty"])
+# Sab products aur unki price
+products = {
+    "Gents Suit": 3500,
+    "Pant Shirt": 2500,
+    "Trouser": 1800,
+    "Waistcoat Suit": 5000,
+    "Female Suit - Printed": 2800,
+    "Female Suit - Embroidery": 4500,
+    "One Piece": 1800,
+    "2 Piece": 3000,
+    "3 Piece": 4200,
+    "Under Garments - Male": 800,
+    "Under Garments - Female": 900,
+    "Night Suit": 2500,
+    "Kids Suit": 2000,
+    "Salwar Kameez": 2600,
+    "Trouser - Ladies": 1700,
+    "Paint Shirt": 2400,
+    "Sport Kit": 3000,
+}
 
-if cheez == "suit":
-    price = 2500
-    st.write("Suit ki price 2500 hai")
-else:
-    price = 1999
-    st.write("Beauty ki price 1999 hai")
+cheez = st.selectbox("Apko kya chahiye?", list(products.keys()))
+price = products[cheez]
+st.write(cheez + " ki price " + str(price) + " hai")
 
 kitne = st.number_input("Kitne chahiye?", min_value=1, step=1)
 total = price * kitne
