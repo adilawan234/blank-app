@@ -1,4 +1,5 @@
 import streamlit as st
+import os
 
 st.set_page_config(page_title="Adil Fashion & Beauty Hub", layout="wide")
 
@@ -45,7 +46,10 @@ for i in range(0, len(filtered), 3):
     cols = st.columns(3)
     for j, (name, cat, price, img) in enumerate(filtered[i:i+3]):
         with cols[j]:
-            st.image(img, use_container_width=True)
+            if os.path.exists(img):
+                st.image(img, use_container_width=True)
+            else:
+                st.warning(f"Pic nahi mili: {img}")
             st.write(f"**{name}**")
             st.write(cat)
             st.write(f"**Rs. {price}**")
