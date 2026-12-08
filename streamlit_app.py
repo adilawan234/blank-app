@@ -6,11 +6,12 @@ st.title("✨ Adil Fashion & Beauty Hub")
 st.write("Fashion • Beauty • Skincare | Cash on Delivery | All Pakistan Delivery")
 
 WHATSAPP_NUMBER = "923390092428"
-st.link_button("📱 WhatsApp par Order Karo - 03390092428", f"https://wa.me/{WHATSAPP_NUMBER}?text=Assalam o Alaikum! Mujhe order karna hai.")
+st.link_button("📱 【entity-WhatsApp¦canonical_name=WhatsApp】 par Order Karo - 03390092428", f"https://wa.me/{WHATSAPP_NUMBER}?text=Assalam o Alaikum! Mujhe order karna hai.")
 st.divider()
 
+# ===== PART 1: LEATHER JACKETS - NAYI WALI =====
 st.subheader("🧥 Original Leather Jackets - Premium Collection")
-st.write("100% Original Leather | Sizes: M, L, XL, XXL")
+st.write("100% Original Leather | Sizes: M, L, XL, XXL | Rs. 19000 to 22000")
 
 jackets = [
  ("Tan Brown Leather Jacket - Original Leather", 19000, "jacket1.jpg.jpeg"),
@@ -33,7 +34,29 @@ for i in range(0, len(jackets), 2):
                 st.warning(f"Pic nahi mili: {img}")
             st.write(f"**{name}**")
             st.write(f"**Rs. {price}**")
-            st.link_button(f"📱 WhatsApp Order - Rs. {price}", f"https://wa.me/{WHATSAPP_NUMBER}?text=Assalam o Alaikum! Mujhe {name} Rs. {price} wala order karna hai.")
+            st.link_button(f"📱 【entity-WhatsApp¦canonical_name=WhatsApp】 Order - Rs. {price}", f"https://wa.me/{WHATSAPP_NUMBER}?text=Assalam o Alaikum! Mujhe {name} Rs. {price} wala order karna hai.")
 
 st.divider()
-st.write("📱 WhatsApp: 03390092428 | 🌐 Website: https://adilfashion-beauty.streamlit.app")
+
+# ===== PART 2: PURANI WALI PRODUCTS - 37 WALI =====
+st.subheader("🛍️ Fashion, Beauty & Skincare - Purani Collection")
+st.write("Sardiyon ke best products - Fashion, Beauty, Skincare")
+
+# Jacket wali files ko chhor kar baqi sab purani pics dikhao
+all_files = [f for f in os.listdir(".") if f.lower().endswith((".jpg",".jpeg",".png",".webp"))]
+old_files = [f for f in all_files if not f.lower().startswith("jacket")]
+old_files = sorted(old_files)
+st.write(f"{len(old_files)} purani products")
+
+for i in range(0, len(old_files), 3):
+    cols = st.columns(3)
+    for j, img in enumerate(old_files[i:i+3]):
+        idx = i + j
+        with cols[j]:
+            st.image(img, use_container_width=True)
+            st.write(f"**Product {idx+1}**")
+            st.write(f"**Rs. 999**")
+            st.link_button(f"📱 【entity-WhatsApp¦canonical_name=WhatsApp】 Order - Product {idx+1}", f"https://wa.me/{WHATSAPP_NUMBER}?text=Assalam o Alaikum! Mujhe Product {idx+1} order karna hai.")
+
+st.divider()
+st.write("📱 【entity-WhatsApp¦canonical_name=WhatsApp】: 03390092428 | 🌐 Website: https://adilfashion-beauty.streamlit.app")
