@@ -14,15 +14,15 @@ st.subheader("🌸 BAREEZE Airjet Dhanak - Mother Collection")
 st.write("Premium Airjet Dhanak | Digital Print Shirt + Dyed Trouser + Digital Dupatta | 100% Fine Quality | Stamp on Fabric")
 
 bareeze = [
- ("Bareeze Mother Collection - Beige", 2650, "bareeze1.jpg"),
- ("Bareeze Airjet Dhanak - Cream", 2650, "bareeze2.jpg"),
- ("Bareeze Airjet Dhanak - Purple", 2650, "bareeze3.jpg"),
- ("Bareeze Airjet Dhanak - Peach", 2650, "bareeze4.jpg"),
- ("Bareeze Airjet Dhanak - Pink", 2650, "bareeze5.jpg"),
- ("Bareeze Airjet Dhanak - Green", 2650, "bareeze6.jpg"),
- ("Bareeze Airjet Dhanak - Teal", 2650, "bareeze7.jpg"),
- ("Bareeze Airjet Dhanak - Brown", 2650, "bareeze8.jpg"),
- ("Bareeze Airjet Dhanak - Grey", 2650, "bareeze9.jpg"),
+ ("Bareeze Mother Collection - Beige", 2650, "bareeze1.jpg.jpeg"),
+ ("Bareeze Airjet Dhanak - Cream", 2650, "bareeze2.jpg.jpeg"),
+ ("Bareeze Airjet Dhanak - Purple", 2650, "bareeze3.jpg.jpeg"),
+ ("Bareeze Airjet Dhanak - Peach", 2650, "bareeze4.jpg.jpeg"),
+ ("Bareeze Airjet Dhanak - Pink", 2650, "bareeze5.jpg.jpeg"),
+ ("Bareeze Airjet Dhanak - Green", 2650, "bareeze6.jpg.jpeg"),
+ ("Bareeze Airjet Dhanak - Teal", 2650, "bareeze7.jpg.jpeg"),
+ ("Bareeze Airjet Dhanak - Brown", 2650, "bareeze8.jpg.jpeg"),
+ ("Bareeze Airjet Dhanak - Grey", 2650, "bareeze9.jpg.jpeg"),
 ]
 
 for i in range(0, len(bareeze), 3):
