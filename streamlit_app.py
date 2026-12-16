@@ -83,7 +83,8 @@ fashion.append(("Kids Jacket - 2", 1400, "kidsjacket2"))
 fashion.append(("Kids Jacket - 3", 1600, "kidsjacket3"))
 show_products("Fashion - Hoodie / Sweater / Track Suit / Shawl / Kids", fashion)
 st.divider()
-
-# 6. BEAUTY
 beauty = []
-beaut
+beauty.append(("Lipstick", 650, "lipstick"))
+beauty.append(("Foundation", 950, "foundation"))
+beauty.append(("Mascara", 450, "mascara"))
+beauty.append(("Eyeliner", 350, "eyeliner")
