@@ -105,8 +105,7 @@ st.write("### Junaid Jamshed Bundle")
 st.write("Premium Men's Unstitched Suit + Elegant Wool Shawl + Premium Gift-Style Packaging")
 st.write("~~Rs. 6,000~~  **NOW ONLY Rs. 2,950**")
 st.write("Delivery Charges alag hain")
-st.link_button("WhatsApp par Order karein - Combo Deal Rs 2950", "https://wa.me/923390092428?text=Assalam%20o%20Alaikum,%20mujhe%20Combo%20Deal%20Junaid%20Jamshed%20Bundle%20Rs%202950%20wala%20chahiye")
-
+st.link_button("WhatsApp Order - Rs 2950", "https://wa.me/923390092428")
 combo_pics = []
 for i in range(1, 9):
     found = glob.glob(f"combo{i}*")
@@ -120,4 +119,3 @@ for i, pic in enumerate(combo_pics):
             st.image(pic, use_container_width=True)
         except:
             pass
-st.link_button("WhatsApp par Order karein - Combo Deal Rs 2950", "https://wa.me/923390092428?text=Assalam%20o%20Alaikum,%20mujhe%20Combo%20Deal%20Junaid%20Jamshed%20Bundle%20Rs%202950%20wala%20chahiy
