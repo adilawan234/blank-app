@@ -98,17 +98,26 @@ st.divider()
 st.write("WhatsApp: 03390092428 | Website: https://adilfashion-beauty.streamlit.app")
 
 # --- Combo Deal Winter Sale - 8 Pics ---
+import glob
 st.write("---")
 st.write("## Combo Deal Winter Sale Offer 🎉")
 st.write("### Junaid Jamshed Bundle")
 st.write("Premium Men's Unstitched Suit + Elegant Wool Shawl + Premium Gift-Style Packaging")
 st.write("~~Rs. 6,000~~  **NOW ONLY Rs. 2,950**")
 st.write("Delivery Charges alag hain")
+st.link_button("WhatsApp par Order karein - Combo Deal Rs 2950", "https://wa.me/923390092428?text=Assalam%20o%20Alaikum,%20mujhe%20Combo%20Deal%20Junaid%20Jamshed%20Bundle%20Rs%202950%20wala%20chahiye")
 
-combo_pics = ["combo1.jpg.jpeg","combo2.jpg.jpeg","combo3.jpg.jpeg","combo4.jpg.jpeg","combo5.jpg.jpeg","combo6.jpg.jpeg","combo7.jpg.jpeg","combo8.jpg.jpeg"]
+combo_pics = []
+for i in range(1, 9):
+    found = glob.glob(f"combo{i}*")
+    if found:
+        combo_pics.append(found[0])
+
 cols = st.columns(2)
 for i, pic in enumerate(combo_pics):
     with cols[i % 2]:
-        st.image(pic, use_container_width=True)
-
-st.link_button("WhatsApp par Order karein - Combo Deal Rs 2950", "https://wa.me/923390092428?text=Assalam%20o%20Alaikum,%20mujhe%20Combo%20Deal%20Junaid%20Jamshed%20Bundle%20Rs%202950%20wala%20chahiye")
+        try:
+            st.image(pic, use_container_width=True)
+        except:
+            pass
+st.link_button("WhatsApp par Order karein - Combo Deal Rs 2950", "https://wa.me/923390092428?text=Assalam%20o%20Alaikum,%20mujhe%20Combo%20Deal%20Junaid%20Jamshed%20Bundle%20Rs%202950%20wala%20chahiy
